@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ProXizmat – Professional xizmatlar</title>
+
+<style>
+/* ====== GENERAL ====== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ====== HEADER ====== */
+header {
+  background: #0d6efd;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+/* ====== HERO ====== */
+.hero {
+  background: linear-gradient(to right, #0d6efd, #0b5ed7);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: white;
+  color: #0d6efd;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* ====== SECTIONS ====== */
+section {
+  padding: 60px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* ====== SERVICES ====== */
+.services {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.service {
+  background: white;
+  padding: 30px;
+  flex: 1;
+  min-width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* ====== PRICING ====== */
+.pricing {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.price-card {
+  background: white;
+  padding: 30px;
+  flex: 1;
+  min-width: 250px;
+  border-radius: 10px;
+  text-align: center;
+  border: 2px solid #0d6efd;
+}
+
+/* ====== CONTACT ====== */
+form {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  max-width: 500px;
+  margin: auto;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+}
+
+form button {
+  width: 100%;
+  padding: 12px;
+  background: #0d6efd;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* ====== FOOTER ====== */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+/* ====== RESPONSIVE ====== */
+@media(max-width: 768px) {
+  .services, .pricing {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>ProXizmat</h1>
+  <nav>
+    <a href="#services">Xizmatlar</a>
+    <a href="#about">Biz haqimizda</a>
+    <a href="#pricing">Narxlar</a>
+    <a href="#contact">Aloqa</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Professional xizmatlar – tez va ishonchli</h2>
+  <p>Sifat, tajriba va kafolat — biz bilan birga</p>
+  <button onclick="scrollToContact()">Bog‘lanish</button>
+</section>
+
+<section id="services">
+  <h2>Xizmatlarimiz</h2>
+  <div class="services">
+    <div class="service">
+      <h3>Web sayt yaratish</h3>
+      <p>Zamonaviy va tezkor saytlar</p>
+    </div>
+    <div class="service">
+      <h3>Texnik yordam</h3>
+      <p>24/7 qo‘llab-quvvatlash</p>
+    </div>
+    <div class="service">
+      <h3>Konsultatsiya</h3>
+      <p>Professional maslahatlar</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>Nega biz?</h2>
+  <p style="text-align:center;">
+    5+ yil tajriba, 100+ muvaffaqiyatli loyihalar va mamnun mijozlar.
+  </p>
+</section>
+
+<section id="pricing">
+  <h2>Narxlar</h2>
+  <div class="pricing">
+    <div class="price-card">
+      <h3>Basic</h3>
+      <p>500 000 so‘m</p>
+    </div>
+    <div class="price-card">
+      <h3>Standard</h3>
+      <p>1 000 000 so‘m</p>
+    </div>
+    <div class="price-card">
+      <h3>Premium</h3>
+      <p>2 000 000 so‘m</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Aloqa</h2>
+  <form onsubmit="sendForm(event)">
+    <input type="text" placeholder="Ismingiz" required>
+    <input type="tel" placeholder="Telefon raqamingiz" required>
+    <textarea placeholder="Xabaringiz"></textarea>
+    <button type="submit">Yuborish</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 ProXizmat. Barcha huquqlar himoyalangan.</p>
+</footer>
+
+<script>
+function scrollToContact() {
+  document.getElementById("contact").scrollIntoView({
+    behavior: "smooth"
+  });
+}function sendForm(e) {
+  e.preventDefault();
+  alert("Xabaringiz yuborildi! Tez orada bog‘lanamiz.");
+}
+</script>
+
+</body>
+</html>
